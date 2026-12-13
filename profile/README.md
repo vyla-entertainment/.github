@@ -1,6 +1,6 @@
 <div align="center">
 
-![Vyla](https://vyla.cc/src/assets/images/thumbnail.png)
+![Vyla](https://raw.githubusercontent.com/vyla-entertainment/.github/refs/heads/main/profile/assets/thumbnail.png)
 
 # Vyla Entertainment
 
