@@ -1,6 +1,6 @@
 <div align="center">
 
-![Vyla](https://vyla.cc/src/assets/images/devices.webp)
+![Vyla](https://vyla.cc/src/assets/images/thumbnail.png)
 
 # Vyla Entertainment
 
